@@ -1,0 +1,366 @@
+{
+  "project": "animal-testing",
+  "generated_at": "2026-12-10T20:47:22.750058+00:00",
+  "quick_mode": true,
+  "seed": 20261210,
+  "wall_time_s": 7.0,
+  "hardware": "macOS-27.2.1-arm64-arm-64bit / arm",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.5.5"
+  },
+  "fit": {
+    "target_assay": "lorincz2021-hepg2-2d-mtt",
+    "target_mm": 10.0,
+    "simulated_mm": 9.642289307068577,
+    "rel_error": -0.03577106929314233,
+    "fitted_params": {
+      "k_ox": 0.037713245567182446,
+      "k_death": 0.1353795461148591,
+      "r_thr": 0.34909433356830083
+    }
+  },
+  "validation": [
+    {
+      "assay": "lorincz2021-hepg2-2d-mtt",
+      "endpoint": "viability",
+      "hours": 24.0,
+      "published_mm": 10.0,
+      "simulated_mm": 9.6423,
+      "ratio": 0.964,
+      "role": "fit-target"
+    },
+    {
+      "assay": "chembl2411429-hepg2-atp",
+      "endpoint": "atp",
+      "hours": 24.0,
+      "published_mm": 0.594,
+      "simulated_mm": 4.6929,
+      "ratio": 7.901,
+      "role": "held-out"
+    },
+    {
+      "assay": "kim2024-hepg2-2d",
+      "endpoint": "viability",
+      "hours": 24.0,
+      "published_mm": 14.95,
+      "simulated_mm": 9.6423,
+      "ratio": 0.645,
+      "role": "held-out"
+    },
+    {
+      "assay": "kim2024-heparg-2d",
+      "endpoint": "viability",
+      "hours": 24.0,
+      "published_mm": 7.11,
+      "simulated_mm": 9.6423,
+      "ratio": 1.356,
+      "role": "held-out"
+    }
+  ],
+  "trajectory_metrics": {
+    "dose_5": {
+      "final_viability": 1.0,
+      "min_gsh": 0.4151,
+      "gsh_nadir_h": 24.0,
+      "final_damage": 0.1365
+    },
+    "dose_10": {
+      "final_viability": 0.4301,
+      "min_gsh": 0.114,
+      "gsh_nadir_h": 24.0,
+      "final_damage": 1.1204
+    },
+    "dose_20": {
+      "final_viability": 0.001,
+      "min_gsh": 0.0329,
+      "gsh_nadir_h": 24.0,
+      "final_damage": 4.8552
+    }
+  },
+  "hill_note": {},
+  "surrogate": {
+    "n_train": 700,
+    "n_test": 200,
+    "test_r2": 0.9914835706395736,
+    "test_mae_log10": 0.02370027929544449,
+    "train_loss_curve": [
+      1.0559376279513042,
+      0.6609107255935669,
+      0.21951780219872793,
+      0.211277703444163,
+      0.1275276020169258,
+      0.12238175173600514,
+      0.10858274002869923,
+      0.09025198717912038,
+      0.08353312810262044,
+      0.0712530588110288,
+      0.0618805376191934,
+      0.04896086330215136,
+      0.03616986175378164,
+      0.023775409907102585,
+      0.01404270219306151,
+      0.008542122164120277,
+      0.006364504651476939,
+      0.004183861271788676,
+      0.0024131020375837884,
+      0.0016761289831871788,
+      0.0014399616435791056,
+      0.0013112474310522277,
+      0.0012469181092455983,
+      0.0011875991864750783,
+      0.0011755337084953983,
+      0.0011390403766805928,
+      0.0011038874508813024,
+      0.001089066150598228,
+      0.0010492693594036002,
+      0.0010265873473448057,
+      0.0010066490892010431,
+      0.0009796297720943887,
+      0.0009661465107152859,
+      0.0009358978325811526,
+      0.0009193679046196243,
+      0.0008962489664554596,
+      0.0008867839545321962,
+      0.0008526838889035085,
+      0.000829472963232547,
+      0.0008090860404384633,
+      0.0008047101631139716
+    ],
+    "speedup": {
+      "surrogate_s_per_eval": 2.073633246861088e-06,
+      "ode_s_per_eval": 0.030541279166573076,
+      "speedup": 14728.389995098794
+    },
+    "baseline_pred_log10_ec50": 1.0407941341400146
+  },
+  "sobol": {
+    "n_base_samples": 2048,
+    "indices": [
+      {
+        "param": "k_ox",
+        "first_order": 0.8412,
+        "total_order": 0.819
+      },
+      {
+        "param": "k_syn",
+        "first_order": 0.0648,
+        "total_order": 0.0806
+      },
+      {
+        "param": "k_ros",
+        "first_order": 0.0554,
+        "total_order": 0.0384
+      },
+      {
+        "param": "k_death",
+        "first_order": 0.0385,
+        "total_order": 0.0288
+      },
+      {
+        "param": "k_in",
+        "first_order": 0.031,
+        "total_order": 0.0186
+      },
+      {
+        "param": "k_rep",
+        "first_order": 0.0103,
+        "total_order": 0.0165
+      },
+      {
+        "param": "k_cl",
+        "first_order": 0.0257,
+        "total_order": 0.0142
+      },
+      {
+        "param": "r_thr",
+        "first_order": 0.0023,
+        "total_order": 0.0047
+      },
+      {
+        "param": "k_gsh",
+        "first_order": 0.0014,
+        "total_order": 0.0022
+      }
+    ],
+    "ishigami_check": {
+      "estimated_first": [
+        0.323,
+        0.4973,
+        -0.0016
+      ],
+      "estimated_total": [
+        0.5481,
+        0.4717,
+        0.2254
+      ],
+      "exact_first": [
+        0.3139,
+        0.4424,
+        0.0
+      ],
+      "exact_total": [
+        0.5576,
+        0.4424,
+        0.2437
+      ]
+    }
+  },
+  "business": {
+    "n_draws": 4000,
+    "npv_p5": 9.355889492917193,
+    "npv_median": 40.57537496212788,
+    "npv_p95": 95.40325810567525,
+    "p_positive": 0.98825,
+    "breakeven_year_median": 4.0,
+    "frac_breakeven": 0.98975,
+    "inputs": [
+      {
+        "name": "implementation_cost",
+        "unit": "$M",
+        "kind": "beta_pert",
+        "lo": 1.5,
+        "mode": 4.0,
+        "hi": 9.0,
+        "justification": "Platform build-out, data infrastructure, staff training; comparable to enterprise LIMS/informatics deployments reported by vendors and case studies."
+      },
+      {
+        "name": "validation_cost",
+        "unit": "$M",
+        "kind": "beta_pert",
+        "lo": 0.8,
+        "mode": 2.0,
+        "hi": 5.0,
+        "justification": "Retrospective + prospective validation against historical study outcomes; multi-year effort per qualification frameworks (FDA/EMA)."
+      },
+      {
+        "name": "maintenance_cost_yr",
+        "unit": "$M/yr",
+        "kind": "beta_pert",
+        "lo": 0.3,
+        "mode": 0.6,
+        "hi": 1.2,
+        "justification": "Model updates, versioning, QA and compute; scaled from SaaS + FTE costs."
+      },
+      {
+        "name": "n_studies_yr",
+        "unit": "studies/yr",
+        "kind": "triangular",
+        "lo": 20,
+        "mode": 40,
+        "hi": 80,
+        "justification": "Preclinical safety studies per year for a mid-size sponsor; consistent with industry portfolio benchmarks."
+      },
+      {
+        "name": "cost_animal_study",
+        "unit": "$M",
+        "kind": "beta_pert",
+        "lo": 0.3,
+        "mode": 0.75,
+        "hi": 1.8,
+        "justification": "Fully-loaded cost of an in-vivo safety study (animals, husbandry, GLP compliance, histopathology); consistent with published cost analyses."
+      },
+      {
+        "name": "cost_insilico_study",
+        "unit": "$M",
+        "kind": "beta_pert",
+        "lo": 0.02,
+        "mode": 0.06,
+        "hi": 0.15,
+        "justification": "Marginal cost per computational study (compute + review); orders of magnitude below in-vivo once the platform exists."
+      },
+      {
+        "name": "replacement_share_mid",
+        "unit": "fraction",
+        "kind": "triangular",
+        "lo": 0.15,
+        "mode": 0.35,
+        "hi": 0.55,
+        "justification": "Steady-state share of studies replaceable at maturity; bounded because some endpoints still require in-vivo data under current guidance."
+      },
+      {
+        "name": "time_saving_value_yr",
+        "unit": "$M/yr",
+        "kind": "beta_pert",
+        "lo": 0.5,
+        "mode": 2.0,
+        "hi": 6.0,
+        "justification": "Value of weeks-to-months faster safety decisions per year (earlier kill/ advance decisions, fewer late-stage failures)."
+      },
+      {
+        "name": "liability_cost",
+        "unit": "$M",
+        "kind": "beta_pert",
+        "lo": 5.0,
+        "mode": 15.0,
+        "hi": 40.0,
+        "justification": "Cost of a setback year: a false-negative class leading to a missed safety signal downstream (remediation, repeat studies, delay)."
+      }
+    ],
+    "tornado": [
+      {
+        "input": "cost_animal_study",
+        "unit": "$M",
+        "npv_at_lo": 7.704583789290328,
+        "npv_at_hi": 90.43522635442642,
+        "swing": 82.7306425651361
+      },
+      {
+        "input": "n_studies_yr",
+        "unit": "studies/yr",
+        "npv_at_lo": 13.495728768849858,
+        "npv_at_hi": 70.57987213879376,
+        "swing": 57.0841433699439
+      },
+      {
+        "input": "replacement_share_mid",
+        "unit": "fraction",
+        "npv_at_lo": 10.777436227423957,
+        "npv_at_hi": 54.270116890238356,
+        "swing": 43.4926806628144
+      },
+      {
+        "input": "time_saving_value_yr",
+        "unit": "$M/yr",
+        "npv_at_lo": 26.61444494703572,
+        "npv_at_hi": 48.28199419028566,
+        "swing": 21.667549243249937
+      },
+      {
+        "input": "liability_cost",
+        "unit": "$M",
+        "npv_at_lo": 35.42563439015756,
+        "npv_at_hi": 25.269131980515148,
+        "swing": 10.156502409642414
+      },
+      {
+        "input": "cost_insilico_study",
+        "unit": "$M",
+        "npv_at_lo": 34.7299270272348,
+        "npv_at_hi": 27.559938004922994,
+        "swing": 7.169989022311807
+      },
+      {
+        "input": "implementation_cost",
+        "unit": "$M",
+        "npv_at_lo": 34.79650383155843,
+        "npv_at_hi": 27.97832201337661,
+        "swing": 6.818181818181824
+      },
+      {
+        "input": "maintenance_cost_yr",
+        "unit": "$M/yr",
+        "npv_at_lo": 34.36714669054256,
+        "npv_at_hi": 28.837036295408353,
+        "swing": 5.5301103951342085
+      },
+      {
+        "input": "validation_cost",
+        "unit": "$M",
+        "npv_at_lo": 33.56509887288074,
+        "npv_at_hi": 29.920470773707194,
+        "swing": 3.644628099173545
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+assay,citation_key,cell,endpoint,hours,statistic,value_mm,note
+lorincz2021-hepg2-2d-mtt,"Lorincz et al. 2021 Life 11(8):856 doi:10.3390/life11080856 sec3.1 fig1a",HepG2-2D,viability,24,lc50,10.0,"MTT viability LC50, treatment range 1-80 mM"
+kim2024-hepg2-2d,"Kim et al. 2024 JBTR 25(2):53-67 doi:10.12729/jbtr.2024.25.2.53 table3",HepG2-2D,viability,24,ic50,14.95,"sigmoidal dose-response IC50"
+kim2024-heparg-2d,"Kim et al. 2024 JBTR 25(2):53-67 table3",HepaRG-2D,viability,24,ic50,7.11,"differentiated HepaRG, CYP-competent"
+chembl2411429-hepg2-atp,"ChEMBL assay CHEMBL2411429 doc CHEMBL2406914",HepG2-2D,atp,24,ec50,0.594,"intracellular ATP luciferase assay; 594000 nM converted to mM"

@@ -1,0 +1,15 @@
+[project]
+name = "animal-testing"
+version = "0.1.0"
+description = "Computational alternatives to animal testing: mechanistic cell-response simulation, neural surrogates and Monte Carlo adoption analysis"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "torch>=2.2",
+  "matplotlib>=3.8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
